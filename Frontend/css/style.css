@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin: 30px;
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 8px;
+}
+
+canvas {
+    max-width: 600px;
+    margin-top: 20px;
+}
